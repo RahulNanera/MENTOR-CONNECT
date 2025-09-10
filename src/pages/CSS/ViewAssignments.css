@@ -1,0 +1,149 @@
+/* Main container styling */
+.ViewAssignments {
+  text-align: center;
+  margin: 40px 20px;
+  background: linear-gradient(to right, #83a4d4, #b6fbff);
+  padding: 40px;
+  height: 100vh;
+  position: relative;
+  bottom: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Website home image styling */
+.website-Home-Image {
+  height: 80px;
+  width: 300px;
+  position: relative;
+  bottom: 20px;
+  right: 440px;
+  margin-bottom: 30px;
+  animation: slideInLeft 1s ease;
+}
+
+/* Slide-in animation for image */
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-50%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Heading styling */
+.assignment-heading {
+  font-size: 3rem;
+  color: #333;
+  text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 50px;
+  color: #ff6347;
+  animation: fadeInDown 1.5s ease;
+}
+
+/* Fade-in animation for heading */
+@keyframes fadeInDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* List of assignments */
+.assignments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  padding: 0 20px;
+  animation: fadeIn 2s ease;
+}
+
+/* Fade-in animation for cards */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Assignment card styling */
+.assignment-card {
+  background: linear-gradient(145deg, #fff8f0, #ffe0e0);
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  text-align: left;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glowing hover effect */
+.assignment-card:hover {
+  transform: translateY(-15px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(255, 105, 135, 0.4);
+}
+
+/* Gradient hover effect on card border */
+.assignment-card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(45deg, #ff8a8a, #ffc0cb);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.assignment-card:hover:before {
+  opacity: 0.4;
+}
+
+/* File name and title styling */
+.assignment-card p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Download button styling */
+.download-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  text-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Download button hover effect */
+.download-btn:hover {
+  background: linear-gradient(45deg, #2af598, #009efd);
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}

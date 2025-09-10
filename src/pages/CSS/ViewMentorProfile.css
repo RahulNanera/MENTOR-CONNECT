@@ -1,0 +1,196 @@
+/* Base styles */
+.Mentor-Profile-Container {
+  display: flex;
+  flex-direction: row;
+  gap: 20rem;
+  position: relative;
+  top: 40px;
+  left: 40px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  height: 540px;
+  width: 1170px;
+  cursor: pointer;
+}
+
+.Mentor-Profile-Container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.ImgDiv img {
+  height: 400px;
+  width: 400px;
+  object-fit: cover;
+  margin-right: 20px;
+  border-radius: 50%;
+}
+
+#Btnofbthef {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  width: 200px;
+  position: relative;
+  bottom: 80px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+#Btnofbthef:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.Detailstatep,
+.Detailcityp {
+  color: #555;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.Detailsgp {
+  position: relative;
+  bottom: 130px;
+  text-align: left;
+}
+.Detailsyp {
+  position: relative;
+  bottom: 125px;
+  right: 150px;
+}
+
+.Detailsp {
+  position: relative;
+  text-align: left;
+  bottom: 140px;
+}
+
+.Detailp {
+  position: relative;
+  right: 600px;
+  top: 340px;
+  text-align: left;
+}
+
+.DetailsNameP {
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 10px;
+  text-align: left;
+  position: relative;
+  right: 600px;
+  top: 344px;
+}
+
+.Rating-container {
+  margin-top: 10px;
+}
+
+#Men1 {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+}
+
+/* Responsive styles */
+@media (max-width: 1200px) {
+  .Mentor-Profile-Container {
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    top: 20px;
+    left: 20px;
+    height: auto;
+  }
+
+  .ImgDiv img {
+    height: 300px;
+    width: 300px;
+  }
+
+  #Btnofbthef {
+    margin-top: 10px;
+  }
+
+  .DetailsNameP {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .ImgDiv img {
+    height: 250px;
+    width: 250px;
+  }
+
+  .Mentor-Profile-Container {
+    padding: 10px;
+    top: 10px;
+    left: 10px;
+  }
+
+  #Btnofbthef {
+    margin-top: 10px;
+  }
+
+  .DetailsNameP {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Mentor-Profile-Container {
+    flex-direction: column;
+    padding: 5px;
+    top: 5px;
+    left: 5px;
+  }
+
+  .ImgDiv img {
+    height: 200px;
+    width: 200px;
+  }
+
+  .DetailsNameP {
+    font-size: 18px;
+  }
+
+  #Btnofbthef {
+    margin-top: 10px;
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .Mentor-Profile-Container {
+    padding: 5px;
+    width: 100%;
+  }
+
+  .ImgDiv img {
+    height: 150px;
+    width: 150px;
+  }
+
+  #Btnofbthef {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .DetailsNameP {
+    font-size: 16px;
+  }
+}

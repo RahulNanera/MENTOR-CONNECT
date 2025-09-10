@@ -1,0 +1,20 @@
+#st {
+  position: relative;
+  left: 350px;
+  top: 130px;
+}
+
+.join-btn {
+  background-color: #22d3ee;
+  color: white;
+  border: none;
+  padding: 12px 20px; /* Adjusted padding */
+  border-radius: 5px;
+  cursor: pointer;
+  position: relative;
+  top: 350px;
+  width: 300px;
+  left: 500px;
+  font-size: 17px; /* Adjusted font size */
+  transition: background-color 0.3s ease;
+}

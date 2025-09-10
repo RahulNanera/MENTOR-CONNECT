@@ -1,0 +1,157 @@
+/* Main container for login/signup page */
+.userloginsignup {
+  min-height: 100vh; /* Set minimum height to full viewport */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #83a4d4, #b6fbff);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Login container styling */
+.logincontainer {
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition:
+    transform 0.3s ease-in-out,
+    opacity 0.3s ease-in-out;
+  opacity: 0;
+  transform: translateY(-100px) scale(0.9);
+  animation: popIn 0.6s forwards ease-in-out;
+  min-height: 400px; /* Set minimum height for login container */
+  height: auto; /* Allow it to expand based on content */
+}
+
+/* Pop-in animation */
+@keyframes popIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Heading styling */
+#state1 {
+  text-align: center;
+  color: #007bff;
+  font-size: 24px;
+  margin-bottom: 20px;
+  position: relative;
+  right: 10px;
+}
+
+/* Input field styling */
+.input-field {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.input-field svg {
+  position: absolute;
+  left: 15px;
+  color: #007bff;
+}
+
+/* Input field styling for input elements */
+.input-field input {
+  border: 1px solid #ccc;
+  border-radius: 50px;
+  padding: 10px 50px 10px 45px;
+  width: 100%;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+/* Placeholder styling */
+.input-field input::placeholder {
+  color: #a7a7a7;
+}
+
+/* Input field hover and focus effect */
+.input-field input:focus {
+  border-color: #007bff;
+}
+
+/* Button styling */
+#bn4 {
+  display: block;
+  margin: 30px auto 10px auto;
+  padding: 15px;
+  width: 80%;
+  border-radius: 50px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+#bn4:hover {
+  background-color: #0056b3;
+}
+
+/* Text link styling */
+span {
+  color: #007bff;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Text link hover effect */
+span:hover {
+  color: #0056b3;
+}
+
+/* Terms and Privacy text */
+#tpy,
+#epy {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.iai {
+  position: relative;
+  top: 34px;
+}
+
+/* Responsive styling for tablets (width <= 768px) */
+@media only screen and (max-width: 768px) {
+  .logincontainer {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #bn4 {
+    width: 100%;
+  }
+}
+
+/* Responsive styling for mobile devices (width <= 480px) */
+@media only screen and (max-width: 480px) {
+  .logincontainer {
+    padding: 15px;
+  }
+
+  .input-field input {
+    width: 100%;
+  }
+
+  #bn4 {
+    padding: 12px;
+    width: 100%;
+  }
+
+  #state1 {
+    font-size: 22px;
+  }
+}

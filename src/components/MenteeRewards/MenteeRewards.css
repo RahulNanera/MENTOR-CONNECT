@@ -1,0 +1,186 @@
+/* Overall rewards page */
+.rewards-page {
+  padding: 50px;
+  /* background: linear-gradient(135deg, #a1c4fd, #c2e9fb); */
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form container */
+.form-container {
+  background: linear-gradient(145deg, #ffffff, #f6f6f6);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border-radius: 15px;
+  padding: 30px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 30px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.title {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+input {
+  padding: 12px;
+  margin: 10px 0;
+  width: 90%;
+  border: none;
+  border-radius: 8px;
+  background: #f0f0f0;
+  font-size: 1rem;
+  transition: box-shadow 0.3s ease;
+}
+
+input:focus {
+  box-shadow: 0 0 8px rgba(81, 203, 238, 1);
+  outline: none;
+}
+
+/* Medal buttons styling */
+.medal-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.medal-buttons button {
+  padding: 15px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.LOgo {
+  position: relative;
+  bottom: 270px;
+  height: 80px;
+  width: 300px;
+  right: 450px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+    rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.achievements-title {
+  position: relative;
+  bottom: 30px;
+  right: 10px;
+}
+.medal-buttons button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.gold-btn {
+  background: linear-gradient(145deg, #ffd700, #ffc700);
+}
+
+.silver-btn {
+  background: linear-gradient(145deg, #c0c0c0, #b0b0b0);
+}
+
+.bronze-btn {
+  background: linear-gradient(145deg, #cd7f32, #b66f29);
+}
+
+.medal-buttons button span {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 1.5rem;
+}
+
+/* Task list styling */
+.todo-list {
+  width: 1180px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  position: relative;
+  bottom: 20px;
+  animation: slideUp 0.8s ease-in-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.todo-list h3 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.todo-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.todo-list th,
+.todo-list td {
+  padding: 15px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.todo-list th {
+  background: linear-gradient(145deg, #4a90e2, #357abd);
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 5px;
+}
+
+.todo-list tr {
+  transition: background-color 0.3s ease;
+}
+
+.todo-list tr:hover {
+  background-color: #f4f4f4;
+}
+
+.todo-list td {
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.todo-list tr:nth-child(even) td {
+  background: #f0f8ff;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

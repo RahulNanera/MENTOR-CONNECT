@@ -1,0 +1,244 @@
+.Mentor-profile-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20rem;
+  position: relative;
+  top: 40px;
+  left: 40px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  height: 540px;
+  width: 1170px;
+  cursor: pointer;
+}
+
+.Mentor-profile-container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.Imgdiv img {
+  height: 400px;
+  width: 400px;
+  object-fit: cover;
+  margin-right: 20px;
+  position: relative;
+  bottom: 30px;
+  left: 10px;
+}
+
+#Btnofbth {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  font-size: 16px;
+  position: relative;
+  bottom: 150px;
+  width: 200px;
+}
+
+#Btnofbth:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+#Btnofbthe {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  font-size: 16px;
+  position: relative;
+  bottom: 150px;
+  width: 200px;
+  left: 30px;
+}
+
+#Btnofbthe:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.detailsp {
+  color: #555;
+  position: relative;
+  top: -170px;
+  padding: 10px;
+  text-align: left;
+}
+
+.detailstatep {
+  position: relative;
+  top: 205px;
+  right: 600px;
+  text-align: left;
+  left: 10px;
+}
+.detailcityp {
+  position: relative;
+  top: 158px;
+  right: 490px;
+  left: 10px;
+  text-align: left;
+}
+
+.detailsgp {
+  position: relative;
+  bottom: 150px;
+  left: 15px;
+  text-align: left;
+}
+
+.detailsyp {
+  position: relative;
+  bottom: 145px;
+  padding: 10px;
+  text-align: left;
+  left: 5px;
+}
+
+.detailp {
+  position: relative;
+  right: 575px;
+  top: 330px;
+  text-align: left;
+}
+
+.detailsNameP {
+  position: relative;
+  top: 337px;
+  right: 570px;
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.Rating-container {
+  position: relative;
+  bottom: 10px;
+}
+
+#men1 {
+  height: 300px;
+  width: 300px;
+  position: relative;
+  left: 20px;
+  top: 4px;
+  border-radius: 50%;
+}
+
+#MphotoProfile {
+  border-radius: 50%;
+  height: 300px;
+  width: 300px;
+  position: relative;
+  bottom: -10px;
+  left: 30px;
+}
+
+/* Mobile devices (up to 600px) */
+@media (max-width: 600px) {
+  .Mentor-profile-container {
+    flex-direction: column;
+    gap: 0;
+    width: 360px;
+    padding: 10px;
+    height: auto;
+    position: relative;
+    top: 15px;
+    left: 10px;
+  }
+
+  .Imgdiv img {
+    height: 250px;
+    width: 250px;
+    margin-right: 0;
+    margin-bottom: 25px;
+    margin-right: 40px;
+  }
+
+  #Btnofbth,
+  #Btnofbthe {
+    margin-top: 10px;
+    font-size: 14px;
+    position: static;
+    width: 100%;
+  }
+
+  .detailsp {
+    position: static;
+    top: auto;
+    padding: 5px;
+  }
+
+  .detailsNameP {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+
+  .detailsgp,
+  .detailsyp,
+  .detailp {
+    position: static;
+    margin-bottom: 10px;
+  }
+
+  .Rating-container {
+    position: static;
+    margin-top: 10px;
+  }
+}
+
+/* Tablets (600px to 768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .Mentor-profile-container {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding: 15px;
+    height: auto;
+  }
+
+  .Imgdiv img {
+    height: 300px;
+    width: 300px;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  #Btnofbth,
+  #Btnofbthe {
+    font-size: 15px;
+    width: 100%;
+  }
+
+  .detailsp {
+    padding: 8px;
+  }
+
+  .detailsNameP {
+    font-size: 26px;
+  }
+
+  .detailsgp,
+  .detailsyp,
+  .detailp {
+    margin-bottom: 15px;
+  }
+}

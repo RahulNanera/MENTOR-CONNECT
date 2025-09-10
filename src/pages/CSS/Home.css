@@ -1,0 +1,203 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.home {
+  padding: 20px;
+}
+
+/* Welcome Text */
+.home-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00cfff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+  position: relative;
+  top: 25px;
+}
+
+/* Paragraph Styling */
+#mentorhomep {
+  font-size: 1.1em;
+  color: #666;
+  line-height: 1.6;
+  margin: 20px;
+  text-align: justify;
+  animation: slideIn 2s ease-in-out;
+}
+
+/* Image Styling */
+.Home-image {
+  width: 300px;
+  height: 80px;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  left: 20px;
+}
+
+/* Make home-image responsive */
+@media (min-width: 768px) {
+  .home-image {
+    width: 500px; /* Increases the size for tablets and larger devices */
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-image {
+    width: 600px; /* Larger size for desktops */
+  }
+}
+
+/* Image Hover Effect */
+.Home-image:hover {
+  transform: scale(1.05);
+}
+
+.imageparagraph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0;
+  gap: 20px;
+}
+
+.image {
+  width: 80%;
+  max-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+  right: 30px;
+}
+
+.image:hover {
+  transform: scale(1.05);
+}
+
+/* Button Styling */
+.login-btn,
+.secondary-login-btn {
+  background: linear-gradient(45deg, #00cfff, #008bbf);
+  color: white;
+  padding: 12px 30px;
+  margin: 10px;
+  width: 300px;
+  font-size: 1.1em;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition:
+    background 0.4s ease,
+    transform 0.3s ease,
+    box-shadow 0.4s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.login-btn:hover,
+.secondary-login-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.secondary-login-btn {
+  background: linear-gradient(45deg, #ff7b00, #ff4500);
+}
+
+/* Button Container */
+.button-container {
+  text-align: center;
+}
+
+/* Media Queries */
+@media (min-width: 768px) {
+  .title {
+    font-size: 3em;
+  }
+
+  .imageparagraph {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  #mentorhomep {
+    width: 45%;
+  }
+
+  .image {
+    width: 45%;
+  }
+}
+
+/* Larger screens */
+@media (min-width: 1024px) {
+  .title {
+    font-size: 4em;
+  }
+
+  .imageparagraph {
+    gap: 50px;
+  }
+}
+
+@media (min-width: 480px) {
+  .Home-image {
+    position: relative;
+    top: -10px;
+    left: -10px;
+  }
+
+  .image {
+    position: relative;
+    left: 20px;
+  }
+}
+
+/* Mobile view - make the logo left-most */
+@media (max-width: 480px) {
+  .Home-image {
+    position: relative;
+    left: 0;
+    top: -10px;
+  }
+
+  .image {
+    position: relative;
+    left: 3px;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

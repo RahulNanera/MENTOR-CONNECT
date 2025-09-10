@@ -1,0 +1,42 @@
+/* CSS/ErrorPage.css */
+.error-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f8d7da; /* Light red background */
+}
+
+.error-content {
+  text-align: center;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.error-heading {
+  font-size: 4rem;
+  color: #721c24; /* Dark red color */
+  margin-bottom: 1rem;
+}
+
+.error-message {
+  font-size: 1.25rem;
+  color: #721c24;
+  margin-bottom: 2rem;
+}
+
+.go-home-button {
+  background-color: #007bff; /* Blue button */
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.go-home-button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}

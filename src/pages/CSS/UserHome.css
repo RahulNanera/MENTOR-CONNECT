@@ -1,0 +1,710 @@
+.userhome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+.LOGO {
+  height: 70px;
+  width: 250px;
+  position: relative;
+  right: -35px;
+  top: -1px;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.threelinesicon {
+  cursor: pointer;
+  position: relative;
+  right: 590px;
+  bottom: 80px;
+  z-index: 1000;
+}
+
+.LOGO:hover {
+  transform: scale(1.1);
+  filter: brightness(1.1);
+}
+
+.HEADER {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  height: 160px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  height: 70px;
+}
+
+#logoutBTN {
+  position: absolute;
+  right: 20px;
+  top: 6px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  background-color: #22d3ee;
+}
+
+.HEADER h1 {
+  margin: 0;
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.header nav {
+  display: flex;
+  gap: 15px;
+}
+
+.header button {
+  padding: 12px 20px;
+  border: none;
+  background-color: #22d3ee;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  position: relative;
+  top: 100px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.header button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.search-input {
+  width: 100%;
+  max-width: 600px;
+  padding: 12px;
+  margin: 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  position: relative;
+  bottom: 380px;
+  left: 60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.allbtns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+h3 {
+  position: relative;
+  bottom: 370px;
+  left: 50px;
+}
+
+#nomid {
+  position: relative;
+  left: 400px;
+  top: 100px;
+}
+
+.allbtns {
+  width: 1000px;
+  position: relative;
+  bottom: 160px;
+  left: 45px;
+}
+.allbtns button {
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: black;
+  width: 290px;
+  position: relative;
+  bottom: 300px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+.allbtns button:hover {
+  background-color: #22d3ee;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 91, 187, 0.2);
+}
+
+.mentors-list {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.mentor-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 2fr));
+  gap: 20px;
+  padding: 15px;
+  position: relative;
+  bottom: 430px;
+  left: 40px;
+}
+
+.LOG {
+  position: relative;
+  right: 100px;
+}
+
+.mentor-item {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+.mentor-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.mentor-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.mentor-item:hover .mentor-photo {
+  transform: scale(1.1);
+}
+
+.mentor-item h4 {
+  margin: 10px 0;
+  font-size: 22px;
+  color: #333;
+}
+
+.mentor-item p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.book-slot-btn {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+  font-size: 16px;
+}
+
+.book-slot-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.book-slot-btn:active {
+  background-color: #1e7e34;
+  transform: scale(1);
+}
+
+@media (max-width: 768px) {
+  .header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .header button {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .allbtns button {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+
+  .mentor-list-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .mentor-item {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .LOGO {
+    height: 60px;
+    width: 180px;
+  }
+
+  .header {
+    padding: 5px 10px;
+  }
+
+  .header h1 {
+    font-size: 18px;
+  }
+
+  .allbtns {
+    flex-direction: column;
+  }
+
+  .mentor-item {
+    padding: 10px;
+  }
+
+  .mentor-photo {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/* Show the icon only on smaller screens */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+* Hide the menu and close icons on larger screens */ .menu-icon,
+.close-icon {
+  display: none;
+}
+
+* Initially hide the menu and close icons */ .menu-icon,
+.close-icon {
+  display: none;
+}
+
+/* Display the menu icon and close icon only on smaller screens */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .header nav {
+    display: none; /* Hide the nav by default on smaller screens */
+  }
+
+  .header.open nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #ffffff;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 200px;
+    padding: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+
+  .close-icon {
+    display: block;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: auto;
+  }
+}
+
+/* Ensure menu and close icons are not visible on screens larger than 768px */
+@media (min-width: 769px) {
+  .menu-icon,
+  .close-icon {
+    display: none;
+  }
+
+  .header nav {
+    display: flex; /* Ensure nav is displayed on larger screens */
+  }
+}
+
+.shortcut-links {
+  position: relative;
+  right: 555px;
+}
+
+.side-link {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.shortcut-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.shortcut-links > div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  left: 30px;
+  gap: 10px;
+}
+
+.shortcut-links > div > * {
+  margin: 0 15px;
+  position: relative;
+  left: 60px;
+}
+
+/* Base Styles */
+.shortcut-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  right: 550px; /* Adjust if necessary */
+}
+
+/* Individual Shortcut Link Style */
+.side-link {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  cursor: pointer;
+  padding: 20px;
+  position: relative;
+  bottom: 30px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.side-link:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.side-link p {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Icon Styles */
+.side-link svg {
+  font-size: 24px; /* Adjust size as needed */
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.side-link:hover svg {
+  color: #007bff; /* Highlight color on hover */
+}
+
+/* Responsive Design for Icons and Shortcut Links */
+@media (max-width: 768px) {
+  .shortcut-links {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  }
+
+  .side-link svg {
+    font-size: 20px; /* Adjust size for smaller screens */
+  }
+
+  .side-link p {
+    font-size: 12px; /* Adjust text size for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .shortcut-links {
+    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  }
+
+  .side-link svg {
+    font-size: 18px; /* Adjust size further for very small screens */
+  }
+
+  .side-link p {
+    font-size: 10px;
+  }
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  background-color: #22d3ee;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+  font-size: 16px;
+  position: relative;
+  left: 500px;
+  bottom: 444px;
+}
+
+.filter-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.filter-btn:active {
+  background-color: #1e7e34;
+  transform: scale(1);
+}
+
+.shortcut-links {
+  position: relative;
+  right: 620px;
+}
+.filter-section {
+  position: relative;
+  bottom: 370px;
+  left: 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 7rem;
+}
+
+.filter-dropdown {
+  margin-bottom: 10px;
+}
+
+.filter-dropdown label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.filter-dropdown select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.mentor-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 10px;
+  padding: 10px;
+  position: relative;
+  top: 100px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.mentor-item:hover {
+  background-color: #f0f0f0;
+}
+
+.mentor-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.book-slot-btn {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #22d3ee;
+  color: white;
+  cursor: pointer;
+}
+
+.book-slot-btn:hover {
+  background-color: #22d3ee;
+}
+
+/* Additional Responsive Adjustments */
+
+/* Tablet and small desktop (between 769px to 1024px) */
+@media (max-width: 1024px) {
+  .HEADER {
+    padding: 10px;
+    margin-bottom: 15px;
+    height: auto;
+  }
+
+  .threelinesicon {
+    right: 450px;
+    bottom: 60px;
+  }
+
+  .LOGO {
+    width: 200px;
+  }
+
+  .search-input {
+    max-width: 400px;
+    left: 30px;
+  }
+
+  .allbtns {
+    width: 100%;
+    left: 20px;
+    bottom: 100px;
+  }
+
+  .mentor-list-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    left: 20px;
+    bottom: 200px;
+  }
+
+  .shortcut-links {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    right: 300px;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    gap: 2rem;
+    left: 20px;
+  }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+  .HEADER {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5px 15px;
+  }
+
+  .threelinesicon {
+    right: 20px;
+    bottom: 50px;
+  }
+
+  .LOGO {
+    width: 150px;
+    height: 50px;
+  }
+
+  .search-input {
+    max-width: 100%;
+    margin: 10px 0;
+    left: 0;
+    bottom: 200px;
+  }
+
+  .allbtns {
+    flex-direction: column;
+    width: 100%;
+    left: 0;
+    bottom: 50px;
+  }
+
+  .mentor-list-container {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    left: 0;
+    bottom: 100px;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    gap: 1.5rem;
+    left: 0;
+  }
+
+  .shortcut-links {
+    grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+    right: 0;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .HEADER {
+    padding: 5px 10px;
+  }
+
+  .LOGO {
+    width: 120px;
+    height: 40px;
+  }
+
+  .allbtns button {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .mentor-list-container {
+    grid-template-columns: 1fr;
+    padding: 10px;
+    left: 0;
+    bottom: 50px;
+  }
+
+  .shortcut-links {
+    grid-template-columns: repeat(2, minmax(60px, 1fr));
+    padding: 10px;
+  }
+
+  .filter-section {
+    gap: 1rem;
+  }
+
+  .filter-btn {
+    font-size: 14px;
+    left: 0;
+    bottom: 0;
+  }
+}

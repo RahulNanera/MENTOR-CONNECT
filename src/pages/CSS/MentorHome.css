@@ -1,0 +1,261 @@
+/* Base styling for the MentorHome page */
+.mentorhome {
+  background-color: #f9fafb;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  transition: background-color 0.3s ease; /* Smooth background color transition */
+}
+
+.loGo {
+  height: 70px;
+  width: 250px;
+  position: relative;
+  right: 500px;
+  bottom: 8px;
+}
+
+/* Header styling */
+.Header {
+  width: 100%;
+  background-color: #ffffff; /* White background */
+  color: #333; /* Dark text color for contrast */
+  padding: 15px 20px;
+  height: 60px;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Enhanced shadow for depth */
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.Header:hover {
+  background-color: #f1f1f1; /* Light gray on hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Larger shadow on hover */
+}
+
+/* Navigation styling */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background-color: #22d3ee; /* Blue background */
+  color: white; /* White text */
+  border: none;
+  position: relative;
+  bottom: 85px;
+  width: 110px;
+  left: 1080px;
+  bottom: 90px;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav button:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+  transform: scale(1.05); /* Slightly scale up */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+}
+
+nav button:focus {
+  outline: none;
+}
+
+/* Main title styling */
+#mentor {
+  font-size: 2.5rem;
+  font-weight: 700;
+  position: relative;
+  left: -4px;
+  color: #2c3e50; /* Darker text color */
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+  position: relative;
+  right: 20px;
+  animation:
+    fadeIn 1s ease-out,
+    slideInFromTop 1s ease-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide-in from top animation */
+@keyframes slideInFromTop {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Specific styling for the logo image */
+.Mp {
+  height: 60px;
+  width: 280px;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+  position: relative;
+  bottom: 5px;
+}
+
+.Mp:hover {
+  transform: scale(1.1); /* Slightly scale up */
+  filter: brightness(1.1); /* Slightly brighten on hover */
+}
+
+/* Media Queries for responsiveness */
+
+/* Mobile phones (portrait and landscape) */
+@media (max-width: 600px) {
+  .mentorhome {
+    padding: 10px;
+  }
+
+  #mentor {
+    font-size: 1.8rem;
+    right: 0;
+  }
+
+  nav button {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  .Mp {
+    height: 80px;
+    width: 250px;
+  }
+}
+
+/* Tablets and small laptops */
+@media (min-width: 601px) and (max-width: 1024px) {
+  nav button {
+    padding: 10px 18px;
+    font-size: 15px;
+  }
+
+  #mentor {
+    font-size: 2rem;
+  }
+
+  .Mp {
+    height: 90px;
+    width: 280px;
+  }
+}
+
+/* Desktops and large laptops */
+@media (min-width: 1025px) {
+  nav {
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  nav button {
+    padding: 12px 22px;
+    font-size: 16px;
+  }
+}
+
+/* For mobile devices (max-width: 480px) */
+@media (max-width: 480px) {
+  /* Adjust header elements for mobile */
+  .Header {
+    padding: 10px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* Logo adjustments */
+  .loGo {
+    height: 50px;
+    width: auto;
+    position: relative;
+    right: 0;
+    bottom: 0;
+  }
+
+  /* Menu icon adjustments */
+  .menu-icon {
+    font-size: 1.5rem;
+    position: relative;
+    top: 0;
+    right: 0;
+  }
+
+  /* Sidebar shortcut links */
+  .shortcut-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Sidebar icons */
+  .side-link p.iconsoforsidebar,
+  .side-link p.iconspforsidebar {
+    display: none; /* Hide text labels */
+  }
+
+  .side-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin: 5px 0;
+  }
+
+  /* Adjust the footer and dashboard layout for mobile */
+  .userhome {
+    padding: 0 10px;
+  }
+
+  /* Logout button styling */
+  nav button {
+    font-size: 14px;
+    padding: 8px 12px;
+    width: auto;
+    left: 0;
+    bottom: 0;
+  }
+
+  /* Main title styling */
+  #mentor {
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+  }
+}

@@ -1,0 +1,130 @@
+/* Base styling for the footer */
+.footer {
+  background-color: #ffffff;
+  color: #333;
+  position: relative;
+  top: 80px;
+  padding: 40px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-top: 1px solid #ddd;
+  background: linear-gradient(to right, #83a4d4, #b6fbff);
+}
+
+#footerit {
+  height: 25px;
+  position: relative;
+  top: 19px;
+}
+/* Footer container styling */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  flex: 1;
+  margin: 20px 10px;
+  min-width: 200px;
+}
+
+.footer-section h4 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.newsletter-input {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.newsletter-input input[type="email"] {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+  flex: 1;
+  font-size: 1rem;
+}
+
+.newsletter-input button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  width: 150px;
+  position: relative;
+  top: 9px;
+  border-radius: 0 4px 4px 0;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.footer-social {
+  display: flex;
+}
+
+.footer-social svg {
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.footer-links a {
+  color: #333;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.footer-links a:hover {
+  color: #007bff;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-section {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .newsletter-input {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-input input[type="email"],
+  .newsletter-input button {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .footer-social svg {
+    font-size: 2rem;
+  }
+}

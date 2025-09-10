@@ -1,0 +1,119 @@
+.AddLibrary {
+  /* background: linear-gradient(to right, #83a4d4, #b6fbff); */
+  /* Updated gradient background */
+  background-color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#LibraryH1 {
+  font-size: 3rem;
+  color: black;
+  font-weight: 600;
+  position: relative;
+  bottom: 80px;
+  right: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4); /* Text shadow for better effect */
+}
+
+.add-book-section {
+  background: #fefefe; /* Updated background color */
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  width: 50%;
+  position: relative;
+  bottom: 70px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.add-book-section:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); /* Elevate on hover */
+}
+
+h2 {
+  font-size: 2rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.add-book-section input[type="file"] {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ccc; /* Updated border color */
+  border-radius: 5px;
+  width: 630px;
+  transition: border-color 0.3s ease;
+}
+
+.add-book-section input[type="file"]:hover {
+  border-color: #8f94fb; /* Change border color on hover */
+}
+
+.add-book-section button {
+  background: linear-gradient(
+    to right,
+    #8f94fb,
+    #4e54c8
+  ); /* Updated gradient for buttons */
+  color: white;
+  font-size: 1.2rem;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  width: 300px;
+  position: relative;
+  left: 170px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-book-section button:hover {
+  background: linear-gradient(
+    to right,
+    #4e54c8,
+    #8f94fb
+  ); /* Inverted gradient on hover */
+}
+
+.hhh {
+  width: 250px;
+  height: 80px;
+  margin-bottom: 20px;
+  position: relative;
+  bottom: 70px;
+  right: 500px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); /* Elevate on hover */
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .add-book-section {
+    width: 90%;
+  }
+
+  #LibraryH1 {
+    font-size: 2rem;
+  }
+}
